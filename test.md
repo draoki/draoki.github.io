@@ -1,3 +1,5 @@
-<div markdown="1">
-<h1>Header</h1>
-</div>
+|   |   |
+|---|---|
+| **Good** | **Bad** |
+| `const x = 1;` | `var x = 1;` |
+| Short, named functions | One 400-line function |
