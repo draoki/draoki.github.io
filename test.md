@@ -1,5 +1,18 @@
-|   |   |
-|---|---|
-| **Good** | **Bad** |
-| `const x = 1;` | `var x = 1;` |
-| Short, named functions | One 400-line function |
+<table>
+<tr>
+<td width="50%">
+
+# Test
+
+</td>
+<td width="50%">
+
+**Right column**
+
+```js
+const works = true;
+```
+
+</td>
+</tr>
+</table>
