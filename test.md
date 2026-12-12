@@ -1,3 +1,3 @@
 <div markdown="1">
-# Header
+<h1>Header</h1>
 </div>
