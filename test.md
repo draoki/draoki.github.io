@@ -1,1 +1,1 @@
-# Header <p align="right">foo</p>
+# Header <div align="right">foo</div>
